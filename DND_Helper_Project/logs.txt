@@ -1,0 +1,8 @@
+[2026-03-22 20:00:02] Character added: Yehor
+[2026-03-22 20:01:08] Item added to character ID 1: Boots
+[2026-03-22 20:01:32] Character level updated. ID = 1
+[2026-03-22 20:01:42] Character added: Yehor
+[2026-03-22 20:02:48] Dice rolled: 1d8 = 3
+[2026-03-22 20:02:52] Dice rolled: 1d20 = 17
+[2026-03-22 20:02:54] Dice rolled: 1d20 = 3
+[2026-03-22 20:03:07] Character deleted. ID = 1

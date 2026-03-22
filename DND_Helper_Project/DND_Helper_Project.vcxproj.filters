@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="UI">
+      <UniqueIdentifier>{35750d10-bd3c-460e-b63b-2696bb2c2872}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application">
+      <UniqueIdentifier>{78772881-a03e-4f85-86ba-101a097a4ef6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Domain">
+      <UniqueIdentifier>{72a5336d-375d-475d-9e26-6841f4e4dc19}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Infrastructure">
+      <UniqueIdentifier>{fadd6f55-9f91-43f2-9bbe-a4c8f18e16ee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Database">
+      <UniqueIdentifier>{7cc8dcbc-0809-42fc-b914-03e2e7d2e5df}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Logs">
+      <UniqueIdentifier>{f8905b4e-6d5f-4ff9-a05f-afe3f8f8bd0d}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Character.h">
+      <Filter>Domain</Filter>
+    </ClInclude>
+    <ClInclude Include="Warrior.h">
+      <Filter>Domain</Filter>
+    </ClInclude>
+    <ClInclude Include="Wizard.h">
+      <Filter>Domain</Filter>
+    </ClInclude>
+    <ClInclude Include="Item.h">
+      <Filter>Domain</Filter>
+    </ClInclude>
+    <ClInclude Include="Inventory.h">
+      <Filter>Domain</Filter>
+    </ClInclude>
+    <ClInclude Include="DiceExpression.h">
+      <Filter>Domain</Filter>
+    </ClInclude>
+    <ClInclude Include="GameException.h">
+      <Filter>Domain</Filter>
+    </ClInclude>
+    <ClInclude Include="ILogger.h">
+      <Filter>Domain</Filter>
+    </ClInclude>
+    <ClInclude Include="DatabaseManager.h">
+      <Filter>Infrastructure</Filter>
+    </ClInclude>
+    <ClInclude Include="FileLogger.h">
+      <Filter>Infrastructure</Filter>
+    </ClInclude>
+    <ClInclude Include="GameService.h">
+      <Filter>Application</Filter>
+    </ClInclude>
+    <ClInclude Include="MainForm.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="CharacterForm.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="DiceForm.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Character.cpp">
+      <Filter>Domain</Filter>
+    </ClCompile>
+    <ClCompile Include="Warrior.cpp">
+      <Filter>Domain</Filter>
+    </ClCompile>
+    <ClCompile Include="Wizard.cpp">
+      <Filter>Domain</Filter>
+    </ClCompile>
+    <ClCompile Include="Item.cpp">
+      <Filter>Domain</Filter>
+    </ClCompile>
+    <ClCompile Include="Inventory.cpp">
+      <Filter>Domain</Filter>
+    </ClCompile>
+    <ClCompile Include="DiceExpression.cpp">
+      <Filter>Domain</Filter>
+    </ClCompile>
+    <ClCompile Include="DatabaseManager.cpp">
+      <Filter>Infrastructure</Filter>
+    </ClCompile>
+    <ClCompile Include="FileLogger.cpp">
+      <Filter>Infrastructure</Filter>
+    </ClCompile>
+    <ClCompile Include="GameService.cpp">
+      <Filter>Application</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="logs.txt">
+      <Filter>Logs</Filter>
+    </Text>
+  </ItemGroup>
+</Project>
